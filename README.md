@@ -2,7 +2,7 @@
 
 ![Bounty](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e.svg)
 ![Rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/humbadahulahula/penguin-lighthouse/rank.svg)
-![Reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/reward.svg)
+![Reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/humbadahulahula/penguin-lighthouse/reward.svg)
 
 [Bounty on make.fun](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e)
 
